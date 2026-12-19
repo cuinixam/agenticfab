@@ -1,6 +1,6 @@
 [project]
 name = "agenticfab"
-version = "0.0.0"
+version = "0.1.0"
 description = "Run backlog items through agentic workflows: an item queue, agent states, and a live view of every run."
 readme = "README.md"
 license = "MIT"
